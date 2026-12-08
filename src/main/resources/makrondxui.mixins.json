@@ -1,0 +1,8 @@
+{
+  "required": true,
+  "package": "com.makrondx.ui.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "client": ["ScreenMixin", "TitleScreenMixin", "LevelLoadingScreenMixin", "DownloadingTerrainScreenMixin",
+    "InGameHudMixin", "PressableWidgetMixin", "MusicTrackerMixin", "MinecraftClientMixin"],
+  "injectors": { "defaultRequire": 1 }
+}

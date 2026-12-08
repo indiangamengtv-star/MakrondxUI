@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "id": "makrondxui",
+  "version": "1.0.0",
+  "name": "Makrondx UI",
+  "description": "Video menu background, custom music and gaming style GUI",
+  "authors": ["Makrondx"],
+  "environment": "client",
+  "mixins": ["makrondxui.mixins.json"],
+  "depends": { "minecraft": "1.20.1", "fabricloader": ">=0.15.0", "java": ">=17" }
+}
